@@ -15,6 +15,20 @@
         }
         taskList.Add(new Task(taskId++, title, Priority.Medium));
     }
+    public void MarkDone(int id)
+    {
+        Task? task = taskList.Find(t => t.Id == id);
+
+        if (task == null)
+        {
+            throw new ArgumentException($"Задача с ID {id} не найдена.");
+        }
+
+        task.Done = true;
+
+        Console.WriteLine($"Задача {id} отмечена как выполненная.");
+    }
+
 }
 
 public class Task
