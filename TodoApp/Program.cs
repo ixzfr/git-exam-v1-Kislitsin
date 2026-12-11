@@ -8,6 +8,12 @@
     }
     public void AddTask(string title)
     {
+        if (string.IsNullOrWhiteSpace(title))
+        {
+            Console.WriteLine("Название задачи не может быть пустым.");
+            return;
+        }
+
         taskList.Add(new Task(taskId++, title));
     }
 }
