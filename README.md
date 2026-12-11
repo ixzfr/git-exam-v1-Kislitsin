@@ -1,1 +1,12 @@
-"# git-exam-v1-Kislitsin" 
+# TodoApp
+
+TodoApp - консольное приложение для управления задачами.
+Позволяет добавлять задачи в список и отмечать их выполнение.
+
+## Запуск
+
+```bash
+cd TodoApp
+dotnet build
+dotnet run
+```
