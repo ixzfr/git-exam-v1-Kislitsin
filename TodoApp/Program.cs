@@ -8,20 +8,28 @@
     }
     public void AddTask(string title)
     {
-        taskList.Add(new Task(taskId++, title));
+        taskList.Add(new Task(taskId++, title, Priority.Medium));
     }
 }
 
 public class Task
 {
-    public Task(int id, string title)
+    public Task(int id, string title, Priority priority)
     {
         Id = id;
         Title = title;
         Done = false;
+        Priority = priority;
     }
 
     public int Id { get; set; }
     public string Title { get; set; }
     public bool Done { get; set; }
+    public Priority Priority { get; set; }
+}
+public enum Priority
+{
+    High,
+    Medium,
+    Low
 }
